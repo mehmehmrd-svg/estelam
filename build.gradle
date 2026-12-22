@@ -1,6 +1,0 @@
-plugins { id 'com.android.application' }
-android {
-  namespace 'ir.tamir.dialer'
-  compileSdk 34
-  defaultConfig { applicationId 'ir.tamir.dialer'; minSdk 23; targetSdk 33; versionCode 1; versionName '1.0' }
-}
